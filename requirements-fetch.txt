@@ -1,0 +1,5 @@
+# Only needed to re-download the datasets with scripts/00_fetch_tdc.py.
+# Not required for the main pipeline or CI (the scaffold-split CSVs are committed).
+PyTDC==1.1.19
+setuptools<81
+huggingface_hub

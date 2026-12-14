@@ -1,0 +1,138 @@
+[
+  {
+    "name": "Caco2_Wang",
+    "task": "regression",
+    "category": "Absorption",
+    "file": "Caco2_Wang.csv",
+    "n_train": 728,
+    "n_test": 182
+  },
+  {
+    "name": "HIA_Hou",
+    "task": "classification",
+    "category": "Absorption",
+    "file": "HIA_Hou.csv",
+    "n_train": 461,
+    "n_test": 117
+  },
+  {
+    "name": "Pgp_Broccatelli",
+    "task": "classification",
+    "category": "Absorption",
+    "file": "Pgp_Broccatelli.csv",
+    "n_train": 973,
+    "n_test": 245
+  },
+  {
+    "name": "Lipophilicity_AstraZeneca",
+    "task": "regression",
+    "category": "Absorption",
+    "file": "Lipophilicity_AstraZeneca.csv",
+    "n_train": 3360,
+    "n_test": 840
+  },
+  {
+    "name": "Solubility_AqSolDB",
+    "task": "regression",
+    "category": "Absorption",
+    "file": "Solubility_AqSolDB.csv",
+    "n_train": 7984,
+    "n_test": 1996
+  },
+  {
+    "name": "BBB_Martins",
+    "task": "classification",
+    "category": "Distribution",
+    "file": "BBB_Martins.csv",
+    "n_train": 1624,
+    "n_test": 406
+  },
+  {
+    "name": "PPBR_AZ",
+    "task": "regression",
+    "category": "Distribution",
+    "file": "PPBR_AZ.csv",
+    "n_train": 1290,
+    "n_test": 324
+  },
+  {
+    "name": "VDss_Lombardo",
+    "task": "regression",
+    "category": "Distribution",
+    "file": "VDss_Lombardo.csv",
+    "n_train": 904,
+    "n_test": 226
+  },
+  {
+    "name": "CYP2D6_Veith",
+    "task": "classification",
+    "category": "Metabolism",
+    "file": "CYP2D6_Veith.csv",
+    "n_train": 10504,
+    "n_test": 2626
+  },
+  {
+    "name": "CYP3A4_Veith",
+    "task": "classification",
+    "category": "Metabolism",
+    "file": "CYP3A4_Veith.csv",
+    "n_train": 9861,
+    "n_test": 2467
+  },
+  {
+    "name": "CYP2C9_Veith",
+    "task": "classification",
+    "category": "Metabolism",
+    "file": "CYP2C9_Veith.csv",
+    "n_train": 9673,
+    "n_test": 2419
+  },
+  {
+    "name": "Half_Life_Obach",
+    "task": "regression",
+    "category": "Excretion",
+    "file": "Half_Life_Obach.csv",
+    "n_train": 532,
+    "n_test": 135
+  },
+  {
+    "name": "Clearance_Hepatocyte_AZ",
+    "task": "regression",
+    "category": "Excretion",
+    "file": "Clearance_Hepatocyte_AZ.csv",
+    "n_train": 970,
+    "n_test": 243
+  },
+  {
+    "name": "hERG",
+    "task": "classification",
+    "category": "Toxicity",
+    "file": "hERG.csv",
+    "n_train": 523,
+    "n_test": 132
+  },
+  {
+    "name": "AMES",
+    "task": "classification",
+    "category": "Toxicity",
+    "file": "AMES.csv",
+    "n_train": 5821,
+    "n_test": 1457
+  },
+  {
+    "name": "DILI",
+    "task": "classification",
+    "category": "Toxicity",
+    "file": "DILI.csv",
+    "n_train": 379,
+    "n_test": 96
+  },
+  {
+    "name": "LD50_Zhu",
+    "task": "regression",
+    "category": "Toxicity",
+    "file": "LD50_Zhu.csv",
+    "n_train": 5907,
+    "n_test": 1478
+  }
+]
